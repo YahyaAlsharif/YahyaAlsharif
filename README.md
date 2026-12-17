@@ -42,7 +42,7 @@ I helped evolve the privacy model from **BiLSTM → TinyBERT → DeBERTa-v3-xsma
 
 `PyTorch` `Transformers` `DeBERTa` `ONNX Runtime` `INT8` `Token Classification` `Raspberry Pi`
 
-### [ESAS](https://github.com/YahyaAlsharif/ESAS) · graduation project
+### ESAS · graduation project (private repository)
 
 **Experience Saudi As a Saudi** is a backend-first tourism marketplace prototype for locally curated Saudi experiences. I coordinated the **six-person team**, owned the repository and major project documentation, reviewed contributions, and contributed to implementation across the system.
 
