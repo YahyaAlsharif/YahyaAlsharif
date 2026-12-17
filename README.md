@@ -1,16 +1,18 @@
 # Yahya Alsharif
 
-**AI Engineer @ Mawhub** · **Software Engineering @ Umm Al-Qura University '27** · **Competitor @ WorldSkills Shanghai 2026**
+**AI Engineer @ MawHub** · **Cohort Team Lead** · **Software Engineering @ Umm Al-Qura University '27** · **WorldSkills Shanghai 2026 — Software Testing**
 
 I build software and applied AI systems with an emphasis on **reliable implementation, evaluation, testing, and deployment**. My work has ranged from privacy-preserving NLP on Raspberry Pi hardware to full-stack software engineering and international software-testing competition.
 
-Currently, I work as an **AI Engineer at Mawhub**, where I take engineering work from requirements and technical decisions through implementation, testing, documentation, and integration.
+Currently, I work as an **AI Engineer at [MawHub](https://mawhub.io/)** and lead the team behind **[Cohort](https://cohort.mawhub.io/)**. My MawHub work lives on my professional account, **[@YahyaSAlsharif](https://github.com/YahyaSAlsharif)**; this account holds my personal and academic projects.
 
 ---
 
 ## Highlights
 
+- **MawHub — Cohort Team Lead:** lead development of a platform that helps companies discover and evaluate Saudi interns through evidence of their work.
 - **WorldSkills Shanghai 2026 — Software Testing:** represented Saudi Arabia after approximately four months of focused preparation across web, mobile, API, performance, and white-box testing.
+- **Makkah Municipality — Software Engineering Intern:** built the initial prototype of a bilingual digital user-acceptance-testing platform and helped stabilise Version 1 for stakeholder review.
 - **KAUST Academy AI:** selected among the **top 100 students from 14,000+ applicants** and completed the AI Specialisation and eight-week summer internship.
 - **OnKith:** developed the privacy-model track from early sequence-tagging baselines to an INT8 DeBERTa deployment evaluated on IID, OOD, hard-negative, and Raspberry Pi benchmarks.
 - **Software engineering:** coordinated a six-person graduation project and worked across requirements, backend/frontend implementation, testing, documentation, and repository governance.
@@ -18,6 +20,12 @@ Currently, I work as an **AI Engineer at Mawhub**, where I take engineering work
 ---
 
 ## Selected work
+
+### [Cohort](https://cohort.mawhub.io/) · MawHub product, team lead
+
+Cohort helps companies discover and evaluate Saudi interns through evidence of their work, skills, and progress. As **Team Lead**, I guide the platform's development, implement approved designs from our product designers, and build tools that turn evidence of interns' work into AI-assisted summaries for review.
+
+`Technical leadership` `Applied AI` `Product development`
 
 ### [OnKith](https://github.com/YahyaAlsharif/OnKith) · privacy-preserving edge AI
 [Website](https://onkith.online/) · [LinkedIn](https://www.linkedin.com/company/onkith/)
@@ -91,4 +99,4 @@ Across:
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/yahya-alsharif-204103304) · [Portfolio](https://yahyaalsharif.github.io/personal-dashboard/) · [Kaggle](https://www.kaggle.com/ghostylicious) · **yahya.alsharif567@gmail.com**
+[LinkedIn](https://www.linkedin.com/in/yahya-alsharif-204103304) · [MawHub GitHub](https://github.com/YahyaSAlsharif) · [Portfolio](https://yahyaalsharif.github.io/personal-dashboard/) · [Kaggle](https://www.kaggle.com/ghostylicious) · **yahya.alsharif567@gmail.com**
