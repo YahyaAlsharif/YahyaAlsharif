@@ -21,11 +21,15 @@ Currently, I work as an **AI Engineer at [MawHub](https://mawhub.io/)** and lead
 
 ## Selected work
 
+<picture><img src="assets/cohort-mawhub.svg" alt="" width="40" align="right"></picture>
+
 ### [Cohort](https://cohort.mawhub.io/) · MawHub product, team lead
 
 Cohort helps companies discover and evaluate Saudi interns through evidence of their work, skills, and progress. As **Team Lead**, I guide the platform's development, implement approved designs from our product designers, and build tools that turn evidence of interns' work into AI-assisted summaries for review.
 
 `Technical leadership` `Applied AI` `Product development`
+
+<picture><img src="assets/onkith.svg" alt="" width="40" align="right"></picture>
 
 ### [OnKith](https://github.com/YahyaAlsharif/OnKith) · privacy-preserving edge AI
 [Website](https://onkith.online/) · [LinkedIn](https://www.linkedin.com/company/onkith/)
@@ -42,6 +46,8 @@ I helped evolve the privacy model from **BiLSTM → TinyBERT → DeBERTa-v3-xsma
 
 `PyTorch` `Transformers` `DeBERTa` `ONNX Runtime` `INT8` `Token Classification` `Raspberry Pi`
 
+<picture><img src="assets/esas.svg" alt="" width="40" align="right"></picture>
+
 ### ESAS · graduation project (private repository)
 
 **Experience Saudi As a Saudi** is a backend-first tourism marketplace prototype for locally curated Saudi experiences. I coordinated the **six-person team**, owned the repository and major project documentation, reviewed contributions, and contributed to implementation across the system.
@@ -49,6 +55,23 @@ I helped evolve the privacy model from **BiLSTM → TinyBERT → DeBERTa-v3-xsma
 The prototype uses **Java 21, Spring Boot, PostgreSQL, Flyway, Flutter, JWT-based security, REST APIs, and Docker**, with role-aware flows for **travelers, providers, and administrators**. Implemented areas include catalog browsing, authentication, cart and simulated checkout, booking flows, wishlist, provider onboarding/submission, and admin approval/moderation.
 
 `Java` `Spring Boot` `PostgreSQL` `Flutter` `REST APIs` `Docker` `Software Engineering`
+
+#### ESAS in Rust
+
+Development continued beyond the original graduation prototype. We're rebuilding ESAS with **[Laravel for Rust](https://laravel.com/rust/docs)**, bringing the backend and frontend together through **Inertia** while revisiting the architecture and engineering decisions behind the original application.
+
+`Rust` `Laravel for Rust` `Inertia` `React` `TypeScript` `PostgreSQL`
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/al-rukh-dark.svg"><img src="assets/al-rukh-light.svg" alt="" width="40" align="right"></picture>
+
+### AL-RUKH · personal chess studio (private repository)
+
+The opening has always been one of the weakest parts of my chess. I built AL-RUKH to give myself a better way to study, practise, and understand it.
+
+- Designed as a fast, **offline-first desktop application** for studying chess openings
+- Combines book study, interactive drills, and an analysis board for exploring variations and evaluating moves with **Stockfish**
+
+`Rust` `Tauri` `TypeScript` `SQLite` `Stockfish`
 
 ### [kaust-cell-instance-segmentation](https://github.com/YahyaAlsharif/kaust-cell-instance-segmentation) · computer vision
 
@@ -90,9 +113,9 @@ Across:
 
 ## Tech
 
-**Languages:** Python · Java · TypeScript · HTML/CSS  
+**Languages:** Python · Java · TypeScript · Rust · HTML/CSS  
 **AI / ML:** PyTorch · Hugging Face Transformers · ONNX Runtime · TensorFlow Lite · OpenCV · NumPy  
-**Software:** React · Vite · Tailwind CSS · REST APIs · Docker · Git · GitHub  
+**Software:** React · Vite · Tailwind CSS · REST APIs · Tauri · PostgreSQL · SQLite · Docker · Git · GitHub  
 **Testing:** Selenium · Appium · Postman · Newman · JMeter · pytest
 
 ---
