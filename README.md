@@ -75,9 +75,9 @@ The opening has always been one of the weakest parts of my chess. I built AL-RUK
 
 ### [kaust-cell-instance-segmentation](https://github.com/YahyaAlsharif/kaust-cell-instance-segmentation) · computer vision
 
-Placed **3rd of 24 teams** in a KAUST Academy cell-instance segmentation challenge. The final approach used a **ConvNeXt-Tiny U-Net**, continuous per-instance distance prediction, object-centric sampling, and marker-controlled watershed.
+Placed **3rd of 24 teams** in a KAUST Academy cell-instance segmentation challenge. My final single model used a **ConvNeXt-Tiny U-Net**, continuous per-instance distance prediction, object-centric sampling, and marker-controlled watershed.
 
-Final private leaderboard score: **0.5472** · grouped-validation F1: **0.8144**
+Team private score, from my earlier two-model blend: **0.5472** · final single model: **0.5463** private, **0.8144** grouped-validation F1
 
 `PyTorch` `ConvNeXt` `U-Net` `OpenCV` `Watershed`
 
@@ -85,15 +85,15 @@ Final private leaderboard score: **0.5472** · grouped-validation F1: **0.8144**
 
 Built an MI-GAN reconstruction pipeline with test-matched dynamic masks, YuNet face filtering, fixed evaluation masks, and gated checkpoint selection.
 
-Reconstructed all **8,000** test images and finished **3rd** with a private-leaderboard **FID of 12.02**.
+Reconstructed all **8,000** test images and finished **3rd** with a private-leaderboard **FID of 12**.
 
 `PyTorch` `MI-GAN` `OpenCV` `YuNet` `Clean-FID`
 
 ### [flappy_bird_challenge](https://github.com/YahyaAlsharif/flappy_bird_challenge) · reinforcement learning
 
-Built a CPU-trained **Dueling Double DQN** with prioritised experience replay and stability-focused checkpoint selection. Diagnosed a major training collapse from evaluation history and rebuilt the target-update strategy using Polyak averaging.
+Built a CPU-trained **Dueling Double DQN** with prioritised experience replay. Diagnosed a major training collapse from its evaluation history, then rebuilt it with Polyak-averaged target updates and stability-focused checkpoint selection.
 
-Best episode: **5,120 pipes** · unseen five-seed holdout mean: **400**
+First model, best episode: **5,120 pipes** · rebuilt model, unseen five-seed holdout mean: **400**
 
 `PyTorch` `Gymnasium` `NumPy`
 
